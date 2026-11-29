@@ -1,0 +1,9 @@
+{
+  "id": "leviton",
+  "name": "Leviton Decora Smart Wi-Fi",
+  "ha_folder": "leviton_decora_smart_wifi",
+  "domains": ["leviton_decora_smart_wifi"],
+  "keep": [],
+  "backup_paths": [],
+  "remove_paths": []
+}
