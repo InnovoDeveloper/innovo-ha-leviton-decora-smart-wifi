@@ -2,6 +2,11 @@
 
 All notable changes in this Innovo fork. Upstream releases by [@schmittx](https://github.com/schmittx/home-assistant-leviton-decora-smart-wifi) are noted where this fork rebases onto them.
 
+## [2026.12.1] - 2026-12-03 (Innovo fork, based on upstream 2.1.3)
+
+### Fixed
+- **"`CONN_CLASS_CLOUD_POLL` was used from leviton_decora_smart_wifi, this is a deprecated constant" warning** on recent Home Assistant versions. The config flow no longer sets a connection class: Home Assistant has not used it since 2021.6 and removes the constant in 2027.5. Nothing changes in behavior, and the minimum Home Assistant version stays 2026.6.0.
+
 ## [2026.10.2] - 2026-10-05 (Innovo fork, based on upstream 2.1.3)
 
 Folds in the unreleased 2026.9.2 and 2026.10.1 work and ports the useful parts of upstream 2.2.0–2.2.2. The minimum Home Assistant version stays 2026.6.0: upstream 2.2.x needs 2026.8 (`via_device_id`) and 2.2.2 needs 2026.9 (`probatio`), which this fork deliberately does not require.

@@ -55,7 +55,6 @@ class LevitonConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
     """Handle a config flow for Leviton Decora Smart Wi-Fi integration."""
 
     VERSION = 2
-    CONNECTION_CLASS = config_entries.CONN_CLASS_CLOUD_POLL
 
     def __init__(self) -> None:
         """Initialize."""
